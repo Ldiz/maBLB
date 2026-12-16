@@ -1,5 +1,5 @@
 /// \file   globals.hpp
-/// \author Léonard Izarra <leonardizarra@gmail.com>
+/// \author Léonard Izarra
 /// \date   Tue Jun 22 18:46:49 2010
 /// \brief  Global definitions
  

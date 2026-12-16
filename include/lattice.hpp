@@ -1,5 +1,5 @@
 /// \file   lattice.hpp
-/// \author Léonard de Izarra <leonardizarra@gmail.com>
+/// \author Léonard de Izarra
 /// \date   Tue Jun 22 18:47:01 2010
 
 #ifndef _LATTICE_H_

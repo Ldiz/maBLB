@@ -1,5 +1,5 @@
 /// \file   vspace.hpp
-/// \author Léonard de Izarra <leonardizarra@gmail.com>
+/// \author Léonard de Izarra
 /// \date   Mon Jun 14 13:42:58 2010
 
 #ifndef _VSPACE_H_

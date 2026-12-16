@@ -1,6 +1,6 @@
 /**
  * @file   array.hpp
- * @author Léonard Izarra <leonardizarra@gmail.com>
+ * @author Léonard Izarra
  * @date   Thu Dec 17 11:57:55 2009
  * 
  * @brief  General purpose arrays.

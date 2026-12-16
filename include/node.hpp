@@ -1,5 +1,5 @@
 /// \file   node.hpp
-/// \author Léonard de Izarra <leonardizarra@gmail.com>
+/// \author Léonard de Izarra
 /// \date   Tue Jun 22 18:47:26 2010
 
 #ifndef _NODE_H_

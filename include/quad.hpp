@@ -1,6 +1,6 @@
 /**
  * @file   quad.hpp
- * @author Léonard Izarra <leonardizarra@gmail.com>
+ * @author Léonard Izarra
  * @date   Thu Dec  3 16:53:38 2009
  * 
  * @brief  Gauss-Hermite quadrature.

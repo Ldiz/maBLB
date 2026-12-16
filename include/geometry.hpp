@@ -1,6 +1,6 @@
 /**
  * @file   geometry.hpp
- * @author Léonard de Izarra <leonardizarra@gmail.com>
+ * @author Léonard de Izarra
  * @date   Wed Jun  2 20:57:13 2010
  * 
  * @brief  

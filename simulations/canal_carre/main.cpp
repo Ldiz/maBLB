@@ -1,6 +1,6 @@
 /**
  * @file   main.cpp
- * @author Léonard de Izarra <leonardizarra@gmail.com>
+ * @author Léonard de Izarra
  * @date   Wed Jan 12 21:08:31 2011
  */
 

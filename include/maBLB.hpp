@@ -1,5 +1,5 @@
 /// \file   maBLB.h
-/// \author Léonard Izarra <leonardizarra@gmail.com>
+/// \author Léonard Izarra
 /// \date   Tue Jun 22 18:46:36 2010
 /// \brief  maBLB headers file.
 
@@ -18,8 +18,7 @@
     negligible (\f$ M_a < 0.1 \f$).
    
    @page AboutMe About author
-   <b>maBLB</b> is write by Léonard de Izarra.\n
-   <leonardizarra@[NoSpam]gmail.com>                                   */
+   <b>maBLB</b> is write by Léonard de Izarra.                       */
 /***********************************************************************/
 /* Doxygen's main page *************************************************/
 

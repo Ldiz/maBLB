@@ -1,6 +1,6 @@
 /**
  * @file   sarray.hpp
- * @author Léonard Izarra <leonardizarra@gmail.com>
+ * @author Léonard Izarra
  * @date   Thu Dec  3 16:49:08 2009
  * 
  * @brief  Symetric array.
