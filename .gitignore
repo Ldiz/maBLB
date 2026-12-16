@@ -1,0 +1,12 @@
+# Résultats de simulation (fichiers volumineux)
+*.res
+
+# Dossier de compilation et de runs
+build/
+
+# Exécutables et fichiers objets
+*.exe
+*.o
+
+# Cache SCons
+.sconsign.dblite
